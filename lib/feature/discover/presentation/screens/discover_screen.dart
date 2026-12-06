@@ -23,7 +23,7 @@ class DiscoverScreen extends StatelessWidget {
     ),
     BookModel(
       id: 3,
-      bookName: 'The Pragmatic Programmer',
+      bookName: 'Pragmatic Programmer',
       imageUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKUyxNOkx2gPiJQtYzCyrYka7zj1Uryf6WrEoal0wLCw&s=10',
       author: 'Andrew Hunt and David Thomas',
     ),
