@@ -1,6 +1,8 @@
+import 'package:book_shelf/app/cubit/app_cubit.dart';
+import 'package:book_shelf/app/ui/page/main_shell_page.dart';
 import 'package:book_shelf/core/styles/app_themes.dart';
-import 'package:book_shelf/feature/discover/presentation/screens/discover_screen.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class BookyApp extends StatelessWidget {
@@ -17,7 +19,10 @@ class BookyApp extends StatelessWidget {
           theme: appTheme,
           title: 'Booky',
           debugShowCheckedModeBanner: false,
-          home: DiscoverScreen(),
+          home: BlocProvider(
+            create: (context) => AppCubit(),
+            child: MainShellPage(),
+          ),
           // onGenerateRoute: appRouters.onGenerateRoute,
           // initialRoute: isLoggedInUser? Routes.appLayoutScreen : Routes.loginScreen,
         );
