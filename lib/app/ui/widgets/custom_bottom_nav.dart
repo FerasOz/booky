@@ -20,7 +20,7 @@ class CustomBottomNav extends StatelessWidget {
         color: AppColors.primaryColor,
         boxShadow: [
           BoxShadow(
-            color: Colors.grey.withOpacity(0.1),
+            color: Colors.grey.withValues(alpha: 0.1),
             blurRadius: 10,
             offset: const Offset(0, -5),
           ),
@@ -39,7 +39,7 @@ class CustomBottomNav extends StatelessWidget {
           _buildNavItem(
             context,
             icon: Icons.local_library_outlined,
-            label: "My Books",
+            label: "Library",
             isActive: currentIndex == 1,
             onTap: () => onTap(1),
           ),
